@@ -34,10 +34,13 @@ Structured Logging: Logs timestamped events for debugging and audit trails
 ## 5. Usage
 
 Single Order (Positional Arguments)
-MARKET order
+MARKET order 
+python cli.py Symbol Type(Market) quantity 
+example:
 python cli.py BTCUSDT BUY MARKET 0.001
 
 LIMIT ORDER
+python cli.py Symbol Type(Limit) quantity price
 python cli.py ETHUSDT SELL LIMIT 0.01 2200
 
 BATCH ORDERS(morders.py)

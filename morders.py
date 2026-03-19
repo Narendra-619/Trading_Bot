@@ -35,3 +35,8 @@ orders_to_place = [
         "price": 90.0
     }
 ]
+
+
+#To place a single order
+#python cli.py BTCUSDT BUY MARKET 0.001
+#python cli.py BTCUSDT SELL LIMIT 0.001 2200
