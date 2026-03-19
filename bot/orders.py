@@ -2,9 +2,7 @@ import logging
 from bot.client import get_client
 
 def place_order(symbol, side, order_type, quantity, price=None):
-    """
-    Places an order on Binance Testnet.
-    """
+    #To place an order in binance testnet
     client = get_client()
     try:
         logging.info(f"Placing order: {symbol} {side} {order_type} {quantity} {price}")
@@ -37,9 +35,7 @@ def place_order(symbol, side, order_type, quantity, price=None):
 
 
 def get_order_book_snapshot(symbol, limit=5):
-    """
-    Returns the top bids and asks for a symbol.
-    """
+    #To get bids and snapshots for top order
     client = get_client()
     try:
         order_book = client.get_order_book(symbol=symbol, limit=limit)

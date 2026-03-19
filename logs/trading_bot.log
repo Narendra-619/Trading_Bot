@@ -42,3 +42,23 @@
 2026-03-19 20:19:58,700 | INFO | Time synchronized with Binance server
 2026-03-19 20:19:58,701 | INFO | Placing order: SOLUSDT SELL LIMIT 0.2 90.0
 2026-03-19 20:19:58,867 | INFO | Order success: {'symbol': 'SOLUSDT', 'orderId': 3455372, 'orderListId': -1, 'clientOrderId': 'x-HNA2TXFJde552455fc846eea0348a7', 'transactTime': 1773931797562, 'price': '90.00000000', 'origQty': '0.20000000', 'executedQty': '0.00000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '0.00000000', 'status': 'NEW', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1773931797562, 'fills': [], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-19 20:26:54,703 | INFO | Time synchronized with Binance server
+2026-03-19 20:26:55,944 | INFO | Time synchronized with Binance server
+2026-03-19 20:26:55,945 | INFO | Placing order: BTCUSDT SELL MARKET 0.001 None
+2026-03-19 20:26:56,129 | INFO | Order success: {'symbol': 'BTCUSDT', 'orderId': 20346443, 'orderListId': -1, 'clientOrderId': 'x-HNA2TXFJeedc9f40d2318d48dee311', 'transactTime': 1773932214823, 'price': '0.00000000', 'origQty': '0.00100000', 'executedQty': '0.00100000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '69.46382000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'SELL', 'workingTime': 1773932214823, 'fills': [{'price': '69463.82000000', 'qty': '0.00100000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 3666699}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-19 20:26:57,329 | INFO | Time synchronized with Binance server
+2026-03-19 20:26:57,330 | INFO | Placing order: ETHUSDT SELL LIMIT 0.01 2200.0
+2026-03-19 20:26:57,636 | INFO | Order success: {'symbol': 'ETHUSDT', 'orderId': 11761245, 'orderListId': -1, 'clientOrderId': 'x-HNA2TXFJ94d9714a053c0520581ecd', 'transactTime': 1773932216258, 'price': '2200.00000000', 'origQty': '0.01000000', 'executedQty': '0.00000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '0.00000000', 'status': 'NEW', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1773932216258, 'fills': [], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-19 20:27:00,542 | INFO | Time synchronized with Binance server
+2026-03-19 20:27:00,543 | INFO | Placing order: BNBUSDT SELL LIMIT 0.05 650.0
+2026-03-19 20:27:00,721 | INFO | Order success: {'symbol': 'BNBUSDT', 'orderId': 6439240, 'orderListId': -1, 'clientOrderId': 'x-HNA2TXFJ9c84a5585ba055066bce22', 'transactTime': 1773932219402, 'price': '650.00000000', 'origQty': '0.05000000', 'executedQty': '0.00000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '0.00000000', 'status': 'NEW', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1773932219402, 'fills': [], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-19 20:27:01,988 | INFO | Time synchronized with Binance server
+2026-03-19 20:27:01,990 | INFO | Placing order: ADAUSDT SELL MARKET 10 None
+2026-03-19 20:27:02,149 | ERROR | Order failed: APIError(code=-1013): Filter failure: NOTIONAL
+2026-03-19 20:27:03,514 | INFO | Time synchronized with Binance server
+2026-03-19 20:27:03,515 | INFO | Placing order: SOLUSDT SELL LIMIT 0.2 90.0
+2026-03-19 20:27:03,714 | INFO | Order success: {'symbol': 'SOLUSDT', 'orderId': 3455771, 'orderListId': -1, 'clientOrderId': 'x-HNA2TXFJ280d13b6d690377ef7cc47', 'transactTime': 1773932222376, 'price': '90.00000000', 'origQty': '0.20000000', 'executedQty': '0.00000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '0.00000000', 'status': 'NEW', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1773932222376, 'fills': [], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-19 20:27:16,223 | INFO | Time synchronized with Binance server
+2026-03-19 20:27:17,557 | INFO | Time synchronized with Binance server
+2026-03-19 20:27:17,557 | INFO | Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-03-19 20:27:17,783 | INFO | Order success: {'symbol': 'BTCUSDT', 'orderId': 20346568, 'orderListId': -1, 'clientOrderId': 'x-HNA2TXFJa5aa083927c32627de4994', 'transactTime': 1773932236487, 'price': '0.00000000', 'origQty': '0.00100000', 'executedQty': '0.00100000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '69.46361000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'workingTime': 1773932236487, 'fills': [{'price': '69463.61000000', 'qty': '0.00100000', 'commission': '0.00000000', 'commissionAsset': 'BTC', 'tradeId': 3666710}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}

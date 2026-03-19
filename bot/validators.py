@@ -1,8 +1,5 @@
 def validate_order_input(args):
-    """
-    Validates CLI input arguments for order placement.
-    Raises ValueError if validation fails.
-    """
+   #to validate the user input
 
     symbol = getattr(args, "symbol", None) or getattr(args, "symbols", None)
     if not symbol:

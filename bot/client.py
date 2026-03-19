@@ -7,10 +7,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 def get_client():
-    """
-    Creates and returns a Binance Testnet client
-    with proper time synchronization.
-    """
+    #To create a proper BINANCE testnet user with time sync
     API_KEY = os.getenv("API_KEY")
     API_SECRET = os.getenv("API_SECRET")
 
